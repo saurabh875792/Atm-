@@ -1,0 +1,32 @@
+body{
+    background-image: url(https://t4.ftcdn.net/jpg/04/60/71/01/360_F_460710131_YkD6NsivdyYsHupNvO3Y8MPEwxTAhORh.jpg);
+    background-size: cover;
+}
+#myid {
+     margin-top:300px ;
+     margin-left:700px ;    
+}
+#myid input{
+   
+    height: 25px;
+    width: 200px;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+#login{
+    background-color: chocolate;
+    margin-left: 70px;
+    text-align: center;
+    border-radius: 10px;
+    height: 40px;
+    width:70px;
+    
+    font-size: 19px;
+}
+button:hover{
+    background-color: black;
+    color: white;
+}
+
+
